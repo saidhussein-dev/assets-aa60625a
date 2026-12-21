@@ -1,1 +1,1 @@
-{"run":"50749500250","url":"","port":"","health":"","restarts":0,"up":21003,"ts":1797858281,"status":"stopped","err":"Traceback (most recent call last):","next":"ArthurBARBU/assets-aa60625a","next_ts":1797858006}
+{"run":"50830162124","url":"","port":"","health":"","restarts":0,"up":83,"ts":1797865793,"status":"running","err":"Traceback (most recent call last):","next":"","next_ts":0}
